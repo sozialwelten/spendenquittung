@@ -1,0 +1,6 @@
+*.pdf
+*.png
+*.jpg
+*.jpeg
+venv/
+__pycache__/
