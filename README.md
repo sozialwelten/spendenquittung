@@ -16,7 +16,7 @@ Für jede PDF entsteht daneben eine Datei mit dem Zusatz `_korrigiert`. Das Skri
 ./install.sh
 ```
 
-Legt eine eigene Python-Umgebung mit PyMuPDF unter `~/.local/share/spendenquittung` an und ergänzt in `~/.bash_aliases` den Alias `spendenquittung`.
+Legt eine eigene Python-Umgebung mit PyMuPDF unter `~/.local/share/spendenquittung` an und ergänzt in `~/.bash_aliases` den Alias `spendenquittung`. Der Alias ruft ein kleines Startskript auf. Es prüft vor jedem Aufruf, ob die Python-Umgebung zur Python-Version des Systems passt, und legt sie nach einem Systemupgrade selbst neu an. Für eine neue Fassung aus dem Repo `./install.sh` erneut ausführen.
 
 Die Unterschrift gehört als Bild nach `~/.config/spendenquittung/unterschrift.png`. Helle Flächen werden beim Einblenden durchsichtig.
 
